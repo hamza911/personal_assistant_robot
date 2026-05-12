@@ -10,7 +10,7 @@ import vosk
 import pandas as pd
 
 # --- 1. CONFIGURATION ---
-OPENAI_API_KEY = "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"
+OPENAI_API_KEY = " your key "
 PDF_FILE_NAME = "Safety_HandBook_KAIISE-1.pdf"
 EXCEL_FILE_NAME = "Lab_Students.xlsx"
 
