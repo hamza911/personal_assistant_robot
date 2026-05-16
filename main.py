@@ -1568,7 +1568,8 @@ async def _realtime_session():
                   websockets is not None, pyaudio is not None)
         return
 
-    url = "wss://api.openai.com/v1/realtime?model=gpt-4o-realtime-preview"
+    #url = "wss://api.openai.com/v1/realtime?model=gpt-4o-realtime-preview"
+    url = "wss://api.openai.com/v1/realtime?model=gpt-realtime-2"
     headers = {
         "Authorization": f"Bearer {config.OPENAI_API_KEY}",
         "OpenAI-Beta": "realtime=v1",
